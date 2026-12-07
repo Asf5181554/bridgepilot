@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BridgePilot · 出海联盟客工作台</title>
+  <meta name="description" content="NORDHAUS US 联盟客筛选、触达和回信跟进演示">
+  <link rel="stylesheet" href="styles.css?v=paginated-lists-v1">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><b aria-hidden="true">B</b><span>BridgePilot<small>联盟客工作台</small></span></div>
+      <nav aria-label="工作台导航">
+        <button data-route="home">首页</button>
+        <button data-route="screen">联盟客筛选</button>
+        <button data-route="outreach">写信台</button>
+        <button data-route="ledger">跟进总表</button>
+        <button data-route="inbox">回信简报</button>
+        <button data-route="brand">品牌资产与规则</button>
+      </nav>
+      <div class="sidebar-foot">NORDHAUS</div>
+    </aside>
+    <main>
+      <header class="bar"><span id="breadcrumb"></span></header>
+      <div id="view" class="view"></div>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    </main>
+  </div>
+  <script type="module" src="app.js?v=six-fixes-v1"></script>
+</body>
+</html>

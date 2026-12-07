@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="NORDHAUS US Winter Workshop fictional banner">
+  <rect width="900" height="300" fill="#143d3d"/>
+  <circle cx="728" cy="158" r="106" fill="#226450"/>
+  <path d="M724 247c20-68-11-120-84-144 0 61 37 97 84 104m-5 21c13-86 46-124 103-144-1 71-40 109-103 126" fill="#a9e4bb"/>
+  <g fill="#fff" font-family="system-ui,sans-serif">
+    <text x="60" y="70" font-size="25" letter-spacing="4">NORDHAUS US</text>
+    <text x="60" y="153" font-size="61" font-weight="700">Winter Workshop</text>
+    <text x="60" y="208" font-size="24">Garden tools and raised beds</text>
+    <text x="60" y="257" font-size="18">DEMONSTRATION CREATIVE</text>
+  </g>
+</svg>

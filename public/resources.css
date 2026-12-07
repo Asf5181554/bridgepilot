@@ -1,0 +1,64 @@
+.affiliate-resources { --res-ink:#183a31; --res-bg:#f5f6f1; --res-line:#dfe6dc; --res-accent:#34634d; background:var(--res-bg); color:var(--res-ink); }
+.affiliate-resources a { color:#28533f; text-underline-offset:.2em; }
+.resource-wrap { width:min(100% - clamp(1.5rem,7vw,7rem),1280px); margin-inline:auto; }
+.resource-header { background:#fff; border-bottom:1px solid var(--res-line); }
+.resource-nav { display:flex; align-items:center; gap:clamp(.7rem,3vw,2rem); min-height:72px; flex-wrap:wrap; padding-block:.65rem; }
+.resource-nav nav { display:flex; align-items:center; gap:clamp(.65rem,2vw,1.7rem); flex-wrap:wrap; }
+.resource-nav a { text-decoration:none; font-weight:650; }
+.resource-nav nav a { color:#334a41; font-size:.96rem; }
+.resource-brand { font-family:system-ui,sans-serif; letter-spacing:.08em; font-weight:800!important; }
+.resource-brand span { color:#526d5c; margin-left:.25em; font-size:.85em; }
+.back-link { margin-left:auto; }
+.resource-hero { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1fr); border-radius:1rem; overflow:hidden; margin-top:1.7rem; background:#153b2f; color:white; min-height:285px; }
+.hero-copy { padding:clamp(1.4rem,5vw,3.2rem); align-self:center; }
+.hero-copy h1 { font-size:clamp(2.05rem,6vw,3.8rem); margin:.4rem 0 .65rem; line-height:1.12; }
+.hero-copy > p { color:#d8e8de; max-width:27rem; }
+.market-label { font-size:.94rem; letter-spacing:.08em; }
+.hero-photo { min-width:0; min-height:220px; position:relative; background:#dad8ce; }
+.hero-photo img { position:absolute; width:100%; height:100%; object-fit:cover; }
+.hero-copy .actions { margin-top:1.4rem; gap:1rem; }
+.affiliate-resources .resource-button, .affiliate-resources .resource-outline { border-radius:.48rem; font-weight:650; text-decoration:none; padding:.45rem .75rem; display:inline-flex; align-items:center; min-height:2.35rem; }
+.affiliate-resources .resource-button { background:#e0ebd2; color:#14382a; }
+.affiliate-resources .resource-quiet { color:#f5fffa; }
+.affiliate-resources .resource-outline { background:white; color:#28533f; border:1px solid #becfc1; }
+.resource-outline:hover, .promo-code:hover:not(:disabled) { background:#e8f0e5; }
+.resource-section { margin-top:clamp(1.65rem,4vw,3.1rem); scroll-margin-top:1rem; }
+.section-heading { margin:0 0 .9rem; }
+.section-heading h2, .landing-section h2 { font-size:clamp(1.42rem,2.8vw,1.86rem); color:#193a2f; }
+.section-heading p { color:#435e52; margin-top:.25rem; }
+.coupon-filter { display:flex; gap:.2rem; border:1px solid var(--res-line); border-radius:.6rem; padding:.18rem; background:#e9eee7; }
+.coupon-filter button { color:#294e3e; border:0; padding:.35rem .7rem; border-radius:.42rem; background:none; white-space:nowrap; }
+.coupon-filter button[aria-pressed=true] { background:white; box-shadow:0 1px 3px #203f2e24; font-weight:650; }
+.resource-table { background:#fff; border:1px solid var(--res-line); border-radius:.72rem; overflow:auto; }
+.resource-table table { border-collapse:collapse; width:100%; text-align:left; }
+.resource-table:has(.promo-code) table, #campaign-table table { min-width:900px; }
+.resource-table th, .resource-table td { padding:.7rem .8rem; }
+.resource-table th { font-size:.875rem; white-space:nowrap; background:#e6eee5; }
+.resource-table td { border-top:1px solid var(--res-line); font-size:.94rem; }
+.resource-table tbody tr:nth-child(even) { background:#f8faf7; }
+.resource-table th:first-child, .resource-table td:first-child { padding-left:1rem; }
+.resource-table time, .resource-table .pill { white-space:nowrap; }
+.resource-table code, .promo-code,.resource-details code { font-family:ui-monospace,SFMono-Regular,monospace; font-size:.86rem; color:#173b2e; border-radius:.3rem; padding:.16rem .32rem; background:#eaf3e7; display:inline-block; white-space:nowrap; }
+.promo-code { border:1px solid #c4d7c7; }
+.resource-table td small { display:block; margin-top:.12rem; }
+.resource-feedback:empty { display:none; }
+.resource-feedback { margin-top:.55rem; color:#28533f; }
+.product-thumb { width:5rem; height:4.15rem; border-radius:.45rem; background:#eeefea url('nordhaus-products.jpg') left center/200% auto no-repeat; }
+.product-thumb.right { background-position:right center; }
+.resource-details { display:grid; gap:.5rem; margin-top:.7rem; }
+.resource-details details { background:white; border:1px solid var(--res-line); border-radius:.55rem; padding:.6rem .85rem; scroll-margin-top:.95rem; }
+.resource-details summary { cursor:pointer; font-weight:650; }
+.resource-details p { margin:.45rem 0; }
+.banner-card { padding:.9rem; border-radius:.75rem; border:1px solid var(--res-line); background:white; }
+.banner-card img { display:block; max-width:100%; height:auto; border-radius:.45rem; }
+.banner-card .row { margin-top:.65rem; }
+.resource-footer { padding-block:1.5rem; margin-top:2.25rem; border-top:1px solid var(--res-line); color:#486253; font-size:.88rem; }
+@media(max-width:670px) {
+  .resource-nav { gap:.55rem 1rem; }
+  .resource-nav nav { order:3; width:100%; }
+  .resource-nav nav a { font-size:.875rem; }
+  .resource-hero { grid-template-columns:1fr; }
+  .hero-photo { min-height:160px; }
+  #top table { min-width:620px; }
+}
+.current-promotion { font-size:.92rem; font-weight:650; margin-top:.85rem; }

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NORDHAUS US · 联盟推广资源</title>
+  <link rel="stylesheet" href="styles.css?v=resource-v2">
+  <link rel="stylesheet" href="resources.css">
+</head>
+<body class="affiliate-resources">
+  <header class="resource-header">
+    <div class="resource-wrap resource-nav">
+      <a class="resource-brand" href="#start">NORDHAUS <span>US</span></a>
+      <nav aria-label="推广资源"><a href="#coupons">折扣码</a><a href="#campaigns">营销活动</a><a href="#top">Top Sellers</a><a href="#banners">Banner</a></nav>
+      <a class="back-link" href="index.html#brand">返回 BridgePilot</a>
+    </div>
+  </header>
+  <main class="resource-wrap" id="start">
+    <section class="resource-hero">
+      <div class="hero-copy">
+        <p class="market-label">NORDHAUS US 联盟计划</p>
+        <h1>联盟推广资源</h1>
+        <p>查询美国站折扣码、档期和推广素材。</p><p id="current-promotion" class="current-promotion"></p>
+        <div class="actions"><a class="resource-button" href="#campaigns">查看营销活动</a><a class="resource-quiet" href="#top">浏览畅销品</a></div>
+      </div>
+      <div class="hero-photo"><img src="nordhaus-products.jpg" alt="园艺花床与修枝工具"></div>
+    </section>
+
+    <section class="resource-section" id="coupons">
+      <div class="row section-heading"><div><h2>折扣码</h2><p>查看适用范围，复制发布所需的折扣码。</p></div>
+        <div class="coupon-filter" role="group" aria-label="显示折扣码"><button type="button" value="live" aria-pressed="true">当前有效</button><button type="button" value="all" aria-pressed="false">全部折扣码</button></div>
+      </div>
+      <div id="coupon-table"></div>
+      <p id="resource-feedback" class="resource-feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="resource-section" id="campaigns">
+      <div class="section-heading"><h2>营销活动与素材</h2><p>活动日期按美国东部时间展示。</p></div>
+      <div id="campaign-table"></div>
+    </section>
+
+    <section class="resource-section" id="top">
+      <div class="row section-heading"><div><h2>Top Sellers</h2><p>可用于选购指南、产品测评和季节性专题的精选商品。</p></div><div class="actions"><a class="resource-outline" href="top-sellers.pdf" download>下载 PDF</a><a class="resource-outline" href="top-sellers.xlsx" download>下载 Excel</a></div></div>
+      <div class="resource-table" tabindex="0" role="region" aria-label="Top Sellers 商品清单">
+        <table><thead><tr><th scope="col">商品图</th><th scope="col">商品名称</th><th scope="col">SKU</th><th scope="col">品类</th><th scope="col">参考价</th><th scope="col">商品详情</th></tr></thead>
+          <tbody><tr><td><div class="product-thumb left" role="img" aria-label="Willow raised garden bed"></div></td><td><strong>Willow 4×2 Raised Bed</strong></td><td>NH-GD-042</td><td>Home &amp; Garden</td><td>$89.00</td><td><a href="#willow">查看详情</a></td></tr>
+          <tr><td><div class="product-thumb right" role="img" aria-label="FieldSteel pruning set"></div></td><td><strong>FieldSteel Pruning Set</strong></td><td>NH-DI-017</td><td>DIY</td><td>$39.00</td><td><a href="#fieldsteel">查看详情</a></td></tr></tbody>
+        </table>
+      </div>
+      <div class="resource-details">
+        <details id="willow"><summary>Willow 4×2 Raised Bed</summary><p>雪松架高花床，适合后院园艺、种植入门和户外空间改造专题。</p></details>
+        <details id="fieldsteel"><summary>FieldSteel Pruning Set</summary><p>修枝剪与细枝剪套装，适合季节性修剪和园艺工具选购专题。</p></details>
+      </div>
+    </section>
+
+    <section class="resource-section" id="banners">
+      <div class="section-heading"><h2>Banner 素材库</h2></div>
+      <div class="banner-card">
+        <img src="workshop.svg" width="900" height="300" alt="NORDHAUS Winter Workshop 活动 Banner">
+        <div class="row"><strong>Winter Workshop</strong><div class="actions"><a class="resource-outline" href="workshop.svg" download>下载 900 × 300 SVG</a><button class="resource-outline" id="banner-download" type="button">下载 1200 × 400 PNG</button></div></div>
+      </div>
+    </section>
+
+    <section class="resource-section landing-section" aria-labelledby="landings-title">
+      <h2 id="landings-title">活动落地页</h2>
+      <div class="resource-details">
+        <details id="campaign"><summary>Winter Workshop</summary><div data-campaign="Winter Workshop"></div></details>
+        <details id="storage-event"><summary>Winter Storage Event</summary><div data-campaign="Winter Storage Event"></div></details>
+        <details id="autumn-garden"><summary>Autumn Garden</summary><div data-campaign="Autumn Garden"></div></details>
+      </div>
+    </section>
+  </main>
+  <footer class="resource-wrap resource-footer">NORDHAUS US · BridgePilot 示例推广资源</footer>
+  <script type="module" src="resources.mjs"></script>
+</body>
+</html>
